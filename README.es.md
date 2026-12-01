@@ -19,10 +19,10 @@ Soy abogado corporativo mexicano (energía, hidrocarburos y minería, unos ocho 
 
 <!-- today:start -->
 <p>
-  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5805518&amp;fecha=27/11/2026"><img src="assets/today.svg" width="100%" alt="Última edición del DOF, viernes 27 de noviembre de 2026: Decreto por el que se formula la Declaratoria de las Zonas de Atención Prioritaria para el año 2027. FIX 19.7203, UDI 8.942121."></a>
+  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5805844&amp;fecha=30/11/2026"><img src="assets/today.svg" width="100%" alt="DOF del lunes 30 de noviembre de 2026: Norma Oficial Mexicana NOM-001-NUCL-2026, Factores para el cálculo del Equivalente de Dosis y Equivalente de Dosis Efectivo. FIX 19.6598, UDI 8.948556."></a>
 </p>
 
-<sub>Última edición del DOF, viernes 27 de noviembre de 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5805518&amp;fecha=27/11/2026">Decreto por el que se formula la Declaratoria de las Zonas de Atención Prioritaria para el año 2027.</a> · 167 notas · FIX 19.7203 · UDI 8.942121 · <a href="https://beg-lag.github.io/dof-diario/">busca en el archivo</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">se actualiza cada mañana</a></sub>
+<sub>DOF del lunes 30 de noviembre de 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5805844&amp;fecha=30/11/2026">Norma Oficial Mexicana NOM-001-NUCL-2026, Factores para el cálculo del Equivalente de Dosis y Equivalente de Dosis Efectivo.</a> · 68 notas · FIX 19.6598 · UDI 8.948556 · <a href="https://beg-lag.github.io/dof-diario/">busca en el archivo</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">se actualiza cada mañana</a></sub>
 <!-- today:end -->
 
 ## Derecho, compilado
