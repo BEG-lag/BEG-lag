@@ -19,10 +19,10 @@ Soy abogado corporativo mexicano (energía, hidrocarburos y minería, unos ocho 
 
 <!-- today:start -->
 <p>
-  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5806324&amp;fecha=02/12/2026"><img src="assets/today.svg" width="100%" alt="DOF del miércoles 2 de diciembre de 2026: Decreto por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento Interior del Instituto Mexicano del Seguro Social. FIX 19.6533, UDI 8.954996."></a>
+  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5806474&amp;fecha=03/12/2026"><img src="assets/today.svg" width="100%" alt="DOF del jueves 3 de diciembre de 2026: Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 3/2026, así como los Votos Particulares de las señoras Ministras Sara Irene Herrerías Guerra y… FIX 19.6127, UDI 8.958218."></a>
 </p>
 
-<sub>DOF del miércoles 2 de diciembre de 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5806324&amp;fecha=02/12/2026">Decreto por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento Interior del Instituto Mexicano del Seguro Social.</a> · 80 notas · FIX 19.6533 · UDI 8.954996 · <a href="https://beg-lag.github.io/dof-diario/">busca en el archivo</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">se actualiza cada mañana</a></sub>
+<sub>DOF del jueves 3 de diciembre de 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5806474&amp;fecha=03/12/2026">Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 3/2026, así como…</a> · 140 notas · FIX 19.6127 · UDI 8.958218 · <a href="https://beg-lag.github.io/dof-diario/">busca en el archivo</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">se actualiza cada mañana</a></sub>
 <!-- today:end -->
 
 ## Derecho, compilado

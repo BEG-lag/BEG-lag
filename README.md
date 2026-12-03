@@ -19,10 +19,10 @@ I'm a Mexican corporate lawyer (energy, hydrocarbons and mining, about eight yea
 
 <!-- today:start -->
 <p>
-  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5806324&amp;fecha=02/12/2026"><img src="assets/today.svg" width="100%" alt="Mexico&#x27;s Official Gazette, Wednesday, December 2, 2026: Decreto por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento Interior del Instituto Mexicano del Seguro Social. FIX 19.6533, UDI 8.954996."></a>
+  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5806474&amp;fecha=03/12/2026"><img src="assets/today.svg" width="100%" alt="Mexico&#x27;s Official Gazette, Thursday, December 3, 2026: Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 3/2026, así como los Votos Particulares de las señoras Ministras Sara Irene Herrerías Guerra y… FIX 19.6127, UDI 8.958218."></a>
 </p>
 
-<sub>DOF, Wednesday, December 2, 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5806324&amp;fecha=02/12/2026">Decreto por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento Interior del Instituto Mexicano del Seguro Social.</a> · 80 notes · FIX 19.6533 · UDI 8.954996 · <a href="https://beg-lag.github.io/dof-diario/">search the archive</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">refreshed every morning</a></sub>
+<sub>DOF, Thursday, December 3, 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5806474&amp;fecha=03/12/2026">Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 3/2026, así como…</a> · 140 notes · FIX 19.6127 · UDI 8.958218 · <a href="https://beg-lag.github.io/dof-diario/">search the archive</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">refreshed every morning</a></sub>
 <!-- today:end -->
 
 ## Law, compiled
