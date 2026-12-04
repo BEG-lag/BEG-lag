@@ -19,10 +19,10 @@ I'm a Mexican corporate lawyer (energy, hydrocarbons and mining, about eight yea
 
 <!-- today:start -->
 <p>
-  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5806474&amp;fecha=03/12/2026"><img src="assets/today.svg" width="100%" alt="Mexico&#x27;s Official Gazette, Thursday, December 3, 2026: Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 3/2026, así como los Votos Particulares de las señoras Ministras Sara Irene Herrerías Guerra y… FIX 19.6127, UDI 8.958218."></a>
+  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5806638&amp;fecha=04/12/2026"><img src="assets/today.svg" width="100%" alt="Mexico&#x27;s Official Gazette, Friday, December 4, 2026: Decreto por el que se reforman los diversos Decretos publicados en el Diario Oficial de la Federación el 27 de octubre de 1948 y el 29 de diciembre de 1966, para actualizar los nombres inscritos con letras de oro de… FIX 19.6772, UDI 8.961441."></a>
 </p>
 
-<sub>DOF, Thursday, December 3, 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5806474&amp;fecha=03/12/2026">Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 3/2026, así como…</a> · 140 notes · FIX 19.6127 · UDI 8.958218 · <a href="https://beg-lag.github.io/dof-diario/">search the archive</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">refreshed every morning</a></sub>
+<sub>DOF, Friday, December 4, 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5806638&amp;fecha=04/12/2026">Decreto por el que se reforman los diversos Decretos publicados en el Diario Oficial de la Federación el 27 de octubre de 1948 y el 29 de…</a> · 100 notes · FIX 19.6772 · UDI 8.961441 · <a href="https://beg-lag.github.io/dof-diario/">search the archive</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">refreshed every morning</a></sub>
 <!-- today:end -->
 
 ## Law, compiled
