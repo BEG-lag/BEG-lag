@@ -19,10 +19,10 @@ Soy abogado corporativo mexicano (energía, hidrocarburos y minería, unos ocho 
 
 <!-- today:start -->
 <p>
-  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5806638&amp;fecha=04/12/2026"><img src="assets/today.svg" width="100%" alt="DOF del viernes 4 de diciembre de 2026: Decreto por el que se reforman los diversos Decretos publicados en el Diario Oficial de la Federación el 27 de octubre de 1948 y el 29 de diciembre de 1966, para actualizar los nombres inscritos con letras de oro de… FIX 19.6772, UDI 8.961441."></a>
+  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5806638&amp;fecha=04/12/2026"><img src="assets/today.svg" width="100%" alt="Última edición del DOF, viernes 4 de diciembre de 2026: Decreto por el que se reforman los diversos Decretos publicados en el Diario Oficial de la Federación el 27 de octubre de 1948 y el 29 de diciembre de 1966, para actualizar los nombres inscritos con letras de oro de… FIX 19.6772, UDI 8.964665."></a>
 </p>
 
-<sub>DOF del viernes 4 de diciembre de 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5806638&amp;fecha=04/12/2026">Decreto por el que se reforman los diversos Decretos publicados en el Diario Oficial de la Federación el 27 de octubre de 1948 y el 29 de…</a> · 100 notas · FIX 19.6772 · UDI 8.961441 · <a href="https://beg-lag.github.io/dof-diario/">busca en el archivo</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">se actualiza cada mañana</a></sub>
+<sub>Última edición del DOF, viernes 4 de diciembre de 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5806638&amp;fecha=04/12/2026">Decreto por el que se reforman los diversos Decretos publicados en el Diario Oficial de la Federación el 27 de octubre de 1948 y el 29 de…</a> · 103 notas · FIX 19.6772 · UDI 8.964665 · <a href="https://beg-lag.github.io/dof-diario/">busca en el archivo</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">se actualiza cada mañana</a></sub>
 <!-- today:end -->
 
 ## Derecho, compilado
