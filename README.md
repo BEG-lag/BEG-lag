@@ -19,10 +19,10 @@ I'm a Mexican corporate lawyer (energy, hydrocarbons and mining, about eight yea
 
 <!-- today:start -->
 <p>
-  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5806903&amp;fecha=08/12/2026"><img src="assets/today.svg" width="100%" alt="Mexico&#x27;s Official Gazette, Tuesday, December 8, 2026: Código de Conducta de la Secretaría de Hacienda y Crédito Público. FIX 19.8195, UDI 8.974344."></a>
+  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5807150&amp;fecha=09/12/2026"><img src="assets/today.svg" width="100%" alt="Mexico&#x27;s Official Gazette, Wednesday, December 9, 2026: Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Controversia Constitucional 194/2025. FIX 19.9158, UDI 8.977573."></a>
 </p>
 
-<sub>DOF, Tuesday, December 8, 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5806903&amp;fecha=08/12/2026">Código de Conducta de la Secretaría de Hacienda y Crédito Público.</a> · 198 notes · FIX 19.8195 · UDI 8.974344 · <a href="https://beg-lag.github.io/dof-diario/">search the archive</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">refreshed every morning</a></sub>
+<sub>DOF, Wednesday, December 9, 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5807150&amp;fecha=09/12/2026">Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Controversia Constitucional 194/2025.</a> · 84 notes · FIX 19.9158 · UDI 8.977573 · <a href="https://beg-lag.github.io/dof-diario/">search the archive</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">refreshed every morning</a></sub>
 <!-- today:end -->
 
 ## Law, compiled
