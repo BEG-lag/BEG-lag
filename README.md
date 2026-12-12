@@ -19,10 +19,10 @@ I'm a Mexican corporate lawyer (energy, hydrocarbons and mining, about eight yea
 
 <!-- today:start -->
 <p>
-  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5807397&amp;fecha=10/12/2026"><img src="assets/today.svg" width="100%" alt="Mexico&#x27;s Official Gazette, Thursday, December 10, 2026: Decreto por el que se expropia por causa de utilidad pública la superficie de 21-28-90 hectáreas del ejido &quot;San Mateo Oxtotitlán&quot;, municipio de Toluca (ubicada física y geográficamente en el municipio de Zinacantepec)… FIX 19.7590, UDI 8.981336."></a>
+  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5807429&amp;fecha=11/12/2026"><img src="assets/today.svg" width="100%" alt="Mexico&#x27;s Official Gazette, Friday, December 11, 2026: Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Controversia Constitucional 125/2026, así como los Votos Concurrentes de las señoras Ministras Sara Irene Herrerías Guerra y… FIX 19.8703, UDI 8.981870."></a>
 </p>
 
-<sub>Latest DOF edition, Thursday, December 10, 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5807397&amp;fecha=10/12/2026">Decreto por el que se expropia por causa de utilidad pública la superficie de 21-28-90 hectáreas del ejido &quot;San Mateo Oxtotitlán&quot;…</a> · 146 notes · FIX 19.7590 · UDI 8.981336 · <a href="https://beg-lag.github.io/dof-diario/">search the archive</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">refreshed every morning</a></sub>
+<sub>Latest DOF edition, Friday, December 11, 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5807429&amp;fecha=11/12/2026">Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Controversia Constitucional 125/2026, así como…</a> · 76 notes · FIX 19.8703 · UDI 8.981870 · <a href="https://beg-lag.github.io/dof-diario/">search the archive</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">refreshed every morning</a></sub>
 <!-- today:end -->
 
 ## Law, compiled
