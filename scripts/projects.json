@@ -65,6 +65,19 @@
     ]
   },
   {
+    "slug": "verifica-citas",
+    "url": "https://github.com/BEG-lag/verifica-citas",
+    "kicker": "Legal linter",
+    "accent": "#ffb648",
+    "title": "verifica-citas",
+    "desc": "Checks every citation in a brief against Mexican law on any date, then hands back the .docx with a Word comment on each broken one.",
+    "tags": [
+      "Python",
+      "JavaScript",
+      "Word"
+    ]
+  },
+  {
     "slug": "constitucion-viva",
     "url": "https://github.com/BEG-lag/constitucion-viva",
     "kicker": "Data story",
