@@ -70,7 +70,7 @@
     "kicker": "Deadline calculator",
     "accent": "#ffb648",
     "title": "plazos-mx",
-    "desc": "When is my deadline? Federal courts, TFJA, SAT and IMPI with official non-working days; every skipped day shows its legal basis and DOF source.",
+    "desc": "When is my deadline? Federal courts, TFJA, SAT and IMPI with official non-working days; every skipped day shows its legal basis and where it was published.",
     "tags": [
       "TypeScript",
       "Legal",
