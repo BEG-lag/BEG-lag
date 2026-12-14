@@ -36,9 +36,10 @@ Herramientas abiertas que leen, aplican y auditan el derecho mexicano.
   <a href="https://github.com/BEG-lag/mcp-dof"><img src="assets/cards/mcp-dof.svg" width="49%" alt="mcp-dof: servidor MCP del Diario Oficial de la Federación"></a>
   <a href="https://github.com/BEG-lag/ley-energia-mx"><img src="assets/cards/ley-energia-mx.svg" width="49%" alt="ley-energia-mx: la regulación energética de México por artículo, para Claude por MCP"></a>
   <a href="https://github.com/BEG-lag/verifica-citas"><img src="assets/cards/verifica-citas.svg" width="49%" alt="verifica-citas: linter que verifica las citas legales contra la ley mexicana en cualquier fecha y las comenta en Word"></a>
+  <a href="https://github.com/BEG-lag/plazos-mx"><img src="assets/cards/plazos-mx.svg" width="49%" alt="plazos-mx: cuándo vence tu plazo, con los días inhábiles oficiales de tribunales y autoridades federales"></a>
 </p>
 
-**Pruébalas:** [marcador de reformas aplicadas por IA](https://beg-lag.github.io/reforma-al-dia/) · [leyes federales](https://beg-lag.github.io/leyes-mx/) · [regulación energética por artículo](https://beg-lag.github.io/ley-energia-mx/) · [linter de citas](https://beg-lag.github.io/verifica-citas/)
+**Pruébalas:** [marcador de reformas aplicadas por IA](https://beg-lag.github.io/reforma-al-dia/) · [leyes federales](https://beg-lag.github.io/leyes-mx/) · [regulación energética por artículo](https://beg-lag.github.io/ley-energia-mx/) · [linter de citas](https://beg-lag.github.io/verifica-citas/) · [calculadora de plazos](https://beg-lag.github.io/plazos-mx/)
 
 ## Datos abiertos
 

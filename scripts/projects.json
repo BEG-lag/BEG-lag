@@ -65,6 +65,19 @@
     ]
   },
   {
+    "slug": "plazos-mx",
+    "url": "https://github.com/BEG-lag/plazos-mx",
+    "kicker": "Deadline calculator",
+    "accent": "#ffb648",
+    "title": "plazos-mx",
+    "desc": "When is my deadline? Federal courts, TFJA, SAT and IMPI with official non-working days; every skipped day shows its legal basis and DOF source.",
+    "tags": [
+      "TypeScript",
+      "Legal",
+      "DOF"
+    ]
+  },
+  {
     "slug": "verifica-citas",
     "url": "https://github.com/BEG-lag/verifica-citas",
     "kicker": "Legal linter",

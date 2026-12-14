@@ -36,9 +36,10 @@ Open-source tools that read, apply and audit Mexican law.
   <a href="https://github.com/BEG-lag/mcp-dof"><img src="assets/cards/mcp-dof.svg" width="49%" alt="mcp-dof: MCP server for Mexico's Official Gazette"></a>
   <a href="https://github.com/BEG-lag/ley-energia-mx"><img src="assets/cards/ley-energia-mx.svg" width="49%" alt="ley-energia-mx: Mexico's energy regulation by article, for Claude over MCP"></a>
   <a href="https://github.com/BEG-lag/verifica-citas"><img src="assets/cards/verifica-citas.svg" width="49%" alt="verifica-citas: linter that checks legal citations against Mexican law on any date and comments them in Word"></a>
+  <a href="https://github.com/BEG-lag/plazos-mx"><img src="assets/cards/plazos-mx.svg" width="49%" alt="plazos-mx: when is my deadline, with official non-working days of Mexican federal courts and agencies"></a>
 </p>
 
-**Try it:** [AI reform scoreboard](https://beg-lag.github.io/reforma-al-dia/) · [federal laws](https://beg-lag.github.io/leyes-mx/) · [energy regulation by article](https://beg-lag.github.io/ley-energia-mx/) · [citation linter](https://beg-lag.github.io/verifica-citas/)
+**Try it:** [AI reform scoreboard](https://beg-lag.github.io/reforma-al-dia/) · [federal laws](https://beg-lag.github.io/leyes-mx/) · [energy regulation by article](https://beg-lag.github.io/ley-energia-mx/) · [citation linter](https://beg-lag.github.io/verifica-citas/) · [deadline calculator](https://beg-lag.github.io/plazos-mx/)
 
 ## Open data
 
