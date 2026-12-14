@@ -37,6 +37,7 @@ Herramientas abiertas que leen, aplican y auditan el derecho mexicano.
   <a href="https://github.com/BEG-lag/ley-energia-mx"><img src="assets/cards/ley-energia-mx.svg" width="49%" alt="ley-energia-mx: la regulación energética de México por artículo, para Claude por MCP"></a>
   <a href="https://github.com/BEG-lag/verifica-citas"><img src="assets/cards/verifica-citas.svg" width="49%" alt="verifica-citas: linter que verifica las citas legales contra la ley mexicana en cualquier fecha y las comenta en Word"></a>
   <a href="https://github.com/BEG-lag/plazos-mx"><img src="assets/cards/plazos-mx.svg" width="49%" alt="plazos-mx: cuándo vence tu plazo, con los días inhábiles oficiales de tribunales y autoridades federales"></a>
+  <a href="https://github.com/BEG-lag/boletin-alertas"><img src="assets/cards/boletin-alertas.svg" width="49%" alt="boletin-alertas: avisa cuando tus expedientes aparecen en listas y boletines judiciales"></a>
 </p>
 
 **Pruébalas:** [marcador de reformas aplicadas por IA](https://beg-lag.github.io/reforma-al-dia/) · [leyes federales](https://beg-lag.github.io/leyes-mx/) · [regulación energética por artículo](https://beg-lag.github.io/ley-energia-mx/) · [linter de citas](https://beg-lag.github.io/verifica-citas/) · [calculadora de plazos](https://beg-lag.github.io/plazos-mx/)
@@ -52,9 +53,11 @@ Registros públicos convertidos en datos vivos, APIs e historias visuales.
   <a href="https://github.com/BEG-lag/modelos-al-dia"><img src="assets/cards/modelos-al-dia.svg" width="49%" alt="modelos-al-dia: ChatGPT, Claude, Gemini y Grok comparados y al día"></a>
   <a href="https://github.com/BEG-lag/indicadores-mx"><img src="assets/cards/indicadores-mx.svg" width="49%" alt="indicadores-mx: indicadores oficiales de México como API gratuita"></a>
   <a href="https://github.com/BEG-lag/dof-diario"><img src="assets/cards/dof-diario.svg" width="49%" alt="dof-diario: archivo diario del Diario Oficial"></a>
+  <a href="https://github.com/BEG-lag/normas-mx"><img src="assets/cards/normas-mx.svg" width="49%" alt="normas-mx: Normas Oficiales Mexicanas con su historial en el DOF"></a>
+  <a href="https://github.com/BEG-lag/gaceta-cdmx"><img src="assets/cards/gaceta-cdmx.svg" width="49%" alt="gaceta-cdmx: índice diario de la Gaceta Oficial de la Ciudad de México"></a>
 </p>
 
-**Pruébalas:** [máquina del tiempo de la Constitución](https://beg-lag.github.io/constitucion-viva/) · [API de indicadores](https://beg-lag.github.io/indicadores-mx/) · [radar energético](https://beg-lag.github.io/radar-energia/) · [licitaciones de energía](https://beg-lag.github.io/SupplySense/) · [modelos de IA comparados](https://beg-lag.github.io/modelos-al-dia/) · [buscador del DOF](https://beg-lag.github.io/dof-diario/)
+**Pruébalas:** [máquina del tiempo de la Constitución](https://beg-lag.github.io/constitucion-viva/) · [API de indicadores](https://beg-lag.github.io/indicadores-mx/) · [radar energético](https://beg-lag.github.io/radar-energia/) · [licitaciones de energía](https://beg-lag.github.io/SupplySense/) · [modelos de IA comparados](https://beg-lag.github.io/modelos-al-dia/) · [buscador del DOF](https://beg-lag.github.io/dof-diario/) · [catálogo de NOM](https://beg-lag.github.io/normas-mx/) · [Gaceta CDMX](https://beg-lag.github.io/gaceta-cdmx/)
 
 ## Para el día a día
 
@@ -65,11 +68,12 @@ Herramientas chicas, privadas y útiles todos los días.
   <a href="https://github.com/BEG-lag/aumento-renta"><img src="assets/cards/aumento-renta.svg" width="49%" alt="aumento-renta: ¿cuánto puede subir tu renta?"></a>
   <a href="https://github.com/BEG-lag/pension-imss"><img src="assets/cards/pension-imss.svg" width="49%" alt="pension-imss: ¿cuánto me tocará de pensión?"></a>
   <a href="https://github.com/BEG-lag/finiquito-mx"><img src="assets/cards/finiquito-mx.svg" width="49%" alt="finiquito-mx: calculadora de finiquito conforme a la Ley Federal del Trabajo"></a>
+  <a href="https://github.com/BEG-lag/actualiza-mx"><img src="assets/cards/actualiza-mx.svg" width="49%" alt="actualiza-mx: actualización, recargos, interés legal y multas en UMA en pesos"></a>
   <a href="https://github.com/BEG-lag/facturas-cfdi"><img src="assets/cards/facturas-cfdi.svg" width="49%" alt="facturas-cfdi: organizador de facturas que corre en tu navegador"></a>
   <a href="https://github.com/BEG-lag/mis-laboratorios"><img src="assets/cards/mis-laboratorios.svg" width="49%" alt="mis-laboratorios: tus análisis clínicos en el tiempo, sin subir nada"></a>
 </p>
 
-**Pruébalas:** [¿Hoy circulo?](https://beg-lag.github.io/hoy-circulo/) · [aumento de renta](https://beg-lag.github.io/aumento-renta/) · [pensión](https://beg-lag.github.io/pension-imss/) · [finiquito](https://beg-lag.github.io/finiquito-mx/) · [facturas-cfdi](https://beg-lag.github.io/facturas-cfdi/) · [mis-laboratorios](https://beg-lag.github.io/mis-laboratorios/)
+**Pruébalas:** [¿Hoy circulo?](https://beg-lag.github.io/hoy-circulo/) · [aumento de renta](https://beg-lag.github.io/aumento-renta/) · [pensión](https://beg-lag.github.io/pension-imss/) · [finiquito](https://beg-lag.github.io/finiquito-mx/) · [recargos y actualización](https://beg-lag.github.io/actualiza-mx/) · [facturas-cfdi](https://beg-lag.github.io/facturas-cfdi/) · [mis-laboratorios](https://beg-lag.github.io/mis-laboratorios/)
 
 ## Para Claude Code
 

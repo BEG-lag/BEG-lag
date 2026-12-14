@@ -37,6 +37,7 @@ Open-source tools that read, apply and audit Mexican law.
   <a href="https://github.com/BEG-lag/ley-energia-mx"><img src="assets/cards/ley-energia-mx.svg" width="49%" alt="ley-energia-mx: Mexico's energy regulation by article, for Claude over MCP"></a>
   <a href="https://github.com/BEG-lag/verifica-citas"><img src="assets/cards/verifica-citas.svg" width="49%" alt="verifica-citas: linter that checks legal citations against Mexican law on any date and comments them in Word"></a>
   <a href="https://github.com/BEG-lag/plazos-mx"><img src="assets/cards/plazos-mx.svg" width="49%" alt="plazos-mx: when is my deadline, with official non-working days of Mexican federal courts and agencies"></a>
+  <a href="https://github.com/BEG-lag/boletin-alertas"><img src="assets/cards/boletin-alertas.svg" width="49%" alt="boletin-alertas: alerts when your own case numbers appear in Mexican court lists"></a>
 </p>
 
 **Try it:** [AI reform scoreboard](https://beg-lag.github.io/reforma-al-dia/) · [federal laws](https://beg-lag.github.io/leyes-mx/) · [energy regulation by article](https://beg-lag.github.io/ley-energia-mx/) · [citation linter](https://beg-lag.github.io/verifica-citas/) · [deadline calculator](https://beg-lag.github.io/plazos-mx/)
@@ -52,9 +53,11 @@ Public records turned into living datasets, APIs and visual stories.
   <a href="https://github.com/BEG-lag/modelos-al-dia"><img src="assets/cards/modelos-al-dia.svg" width="49%" alt="modelos-al-dia: ChatGPT, Claude, Gemini and Grok compared and kept current"></a>
   <a href="https://github.com/BEG-lag/indicadores-mx"><img src="assets/cards/indicadores-mx.svg" width="49%" alt="indicadores-mx: Mexico's official indicators as a free static API"></a>
   <a href="https://github.com/BEG-lag/dof-diario"><img src="assets/cards/dof-diario.svg" width="49%" alt="dof-diario: daily archive of the Official Gazette"></a>
+  <a href="https://github.com/BEG-lag/normas-mx"><img src="assets/cards/normas-mx.svg" width="49%" alt="normas-mx: Mexico's official standards (NOM) with their life cycle in the DOF"></a>
+  <a href="https://github.com/BEG-lag/gaceta-cdmx"><img src="assets/cards/gaceta-cdmx.svg" width="49%" alt="gaceta-cdmx: daily index of Mexico City's Official Gazette"></a>
 </p>
 
-**Try it:** [Constitution time machine](https://beg-lag.github.io/constitucion-viva/) · [indicators API](https://beg-lag.github.io/indicadores-mx/) · [energy radar](https://beg-lag.github.io/radar-energia/) · [energy tenders](https://beg-lag.github.io/SupplySense/) · [AI models compared](https://beg-lag.github.io/modelos-al-dia/) · [DOF archive search](https://beg-lag.github.io/dof-diario/)
+**Try it:** [Constitution time machine](https://beg-lag.github.io/constitucion-viva/) · [indicators API](https://beg-lag.github.io/indicadores-mx/) · [energy radar](https://beg-lag.github.io/radar-energia/) · [energy tenders](https://beg-lag.github.io/SupplySense/) · [AI models compared](https://beg-lag.github.io/modelos-al-dia/) · [DOF archive search](https://beg-lag.github.io/dof-diario/) · [NOM catalog](https://beg-lag.github.io/normas-mx/) · [Mexico City gazette](https://beg-lag.github.io/gaceta-cdmx/)
 
 ## Everyday tools
 
@@ -65,11 +68,12 @@ Small, private, useful every day.
   <a href="https://github.com/BEG-lag/aumento-renta"><img src="assets/cards/aumento-renta.svg" width="49%" alt="aumento-renta: how much can my rent go up in Mexico"></a>
   <a href="https://github.com/BEG-lag/pension-imss"><img src="assets/cards/pension-imss.svg" width="49%" alt="pension-imss: IMSS pension estimator"></a>
   <a href="https://github.com/BEG-lag/finiquito-mx"><img src="assets/cards/finiquito-mx.svg" width="49%" alt="finiquito-mx: severance calculator under Mexico's Federal Labor Law"></a>
+  <a href="https://github.com/BEG-lag/actualiza-mx"><img src="assets/cards/actualiza-mx.svg" width="49%" alt="actualiza-mx: tax adjustment, surcharges, legal interest and UMA fines in pesos"></a>
   <a href="https://github.com/BEG-lag/facturas-cfdi"><img src="assets/cards/facturas-cfdi.svg" width="49%" alt="facturas-cfdi: invoice organizer that runs in your browser"></a>
   <a href="https://github.com/BEG-lag/mis-laboratorios"><img src="assets/cards/mis-laboratorios.svg" width="49%" alt="mis-laboratorios: private lab results tracker"></a>
 </p>
 
-**Try it:** [¿Hoy circulo?](https://beg-lag.github.io/hoy-circulo/) · [rent increase](https://beg-lag.github.io/aumento-renta/) · [pension](https://beg-lag.github.io/pension-imss/) · [severance](https://beg-lag.github.io/finiquito-mx/) · [facturas-cfdi](https://beg-lag.github.io/facturas-cfdi/) · [mis-laboratorios](https://beg-lag.github.io/mis-laboratorios/)
+**Try it:** [¿Hoy circulo?](https://beg-lag.github.io/hoy-circulo/) · [rent increase](https://beg-lag.github.io/aumento-renta/) · [pension](https://beg-lag.github.io/pension-imss/) · [severance](https://beg-lag.github.io/finiquito-mx/) · [tax surcharges](https://beg-lag.github.io/actualiza-mx/) · [facturas-cfdi](https://beg-lag.github.io/facturas-cfdi/) · [mis-laboratorios](https://beg-lag.github.io/mis-laboratorios/)
 
 ## For Claude Code
 

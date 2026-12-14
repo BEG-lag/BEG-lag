@@ -284,5 +284,57 @@
       "GSAP",
       "Vercel"
     ]
+  },
+  {
+    "slug": "boletin-alertas",
+    "url": "https://github.com/BEG-lag/boletin-alertas",
+    "kicker": "Litigator alerts",
+    "accent": "#ffb648",
+    "title": "boletin-alertas",
+    "desc": "Alerts when your own case numbers show up in Supreme Court lists or Mexico City's court bulletin. Runs on your machine: publishes code, never data.",
+    "tags": [
+      "Python",
+      "CLI",
+      "Actions"
+    ]
+  },
+  {
+    "slug": "normas-mx",
+    "url": "https://github.com/BEG-lag/normas-mx",
+    "kicker": "Live catalog",
+    "accent": "#7fd8ff",
+    "title": "normas-mx",
+    "desc": "942 Mexican official standards (NOM) with their life cycle in the DOF: drafts, comment deadlines, entry into force and cancellations. Rebuilt daily.",
+    "tags": [
+      "Python",
+      "Data",
+      "RSS"
+    ]
+  },
+  {
+    "slug": "gaceta-cdmx",
+    "url": "https://github.com/BEG-lag/gaceta-cdmx",
+    "kicker": "Live dataset",
+    "accent": "#ffb648",
+    "title": "gaceta-cdmx",
+    "desc": "Mexico City's Official Gazette indexed since January 2025 (9,637 documents), refreshed twice a day, each linked to its page in the official PDF.",
+    "tags": [
+      "Python",
+      "Data",
+      "Actions"
+    ]
+  },
+  {
+    "slug": "actualiza-mx",
+    "url": "https://github.com/BEG-lag/actualiza-mx",
+    "kicker": "Tax calculator",
+    "accent": "#ff5d47",
+    "title": "actualiza-mx",
+    "desc": "Tax adjustment and surcharges (CFF 17-A and 21), legal interest and UMA fines in pesos, using the official INPC and UMA published in the DOF.",
+    "tags": [
+      "TypeScript",
+      "Tax",
+      "Vite"
+    ]
   }
 ]
