@@ -19,10 +19,10 @@ Soy abogado corporativo mexicano (energía, hidrocarburos y minería, unos ocho 
 
 <!-- today:start -->
 <p>
-  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5807429&amp;fecha=11/12/2026"><img src="assets/today.svg" width="100%" alt="Última edición del DOF, viernes 11 de diciembre de 2026: Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Controversia Constitucional 125/2026, así como los Votos Concurrentes de las señoras Ministras Sara Irene Herrerías Guerra y… FIX 19.8703, UDI 8.981870."></a>
+  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5807637&amp;fecha=15/12/2026"><img src="assets/today.svg" width="100%" alt="DOF del martes 15 de diciembre de 2026: Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Controversia Constitucional 22/2026. FIX 19.8735, UDI 8.983470."></a>
 </p>
 
-<sub>Última edición del DOF, viernes 11 de diciembre de 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5807429&amp;fecha=11/12/2026">Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Controversia Constitucional 125/2026, así como…</a> · 76 notas · FIX 19.8703 · UDI 8.981870 · <a href="https://beg-lag.github.io/dof-diario/">busca en el archivo</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">se actualiza cada mañana</a></sub>
+<sub>DOF del martes 15 de diciembre de 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5807637&amp;fecha=15/12/2026">Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Controversia Constitucional 22/2026.</a> · 156 notas · FIX 19.8735 · UDI 8.983470 · <a href="https://beg-lag.github.io/dof-diario/">busca en el archivo</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">se actualiza cada mañana</a></sub>
 <!-- today:end -->
 
 ## Derecho, compilado
