@@ -19,10 +19,10 @@ I'm a Mexican corporate lawyer (energy, hydrocarbons and mining, about eight yea
 
 <!-- today:start -->
 <p>
-  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5807637&amp;fecha=15/12/2026"><img src="assets/today.svg" width="100%" alt="Mexico&#x27;s Official Gazette, Tuesday, December 15, 2026: Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Controversia Constitucional 22/2026. FIX 19.8735, UDI 8.983470."></a>
+  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5807637&amp;fecha=15/12/2026"><img src="assets/today.svg" width="100%" alt="Mexico&#x27;s Official Gazette, Tuesday, December 15, 2026: Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Controversia Constitucional 22/2026. FIX 19.8735, UDI 8.984004."></a>
 </p>
 
-<sub>DOF, Tuesday, December 15, 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5807637&amp;fecha=15/12/2026">Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Controversia Constitucional 22/2026.</a> · 156 notes · FIX 19.8735 · UDI 8.983470 · <a href="https://beg-lag.github.io/dof-diario/">search the archive</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">refreshed every morning</a></sub>
+<sub>Latest DOF edition, Tuesday, December 15, 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5807637&amp;fecha=15/12/2026">Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Controversia Constitucional 22/2026.</a> · 159 notes · FIX 19.8735 · UDI 8.984004 · <a href="https://beg-lag.github.io/dof-diario/">search the archive</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">refreshed every morning</a></sub>
 <!-- today:end -->
 
 ## Law, compiled
