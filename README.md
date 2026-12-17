@@ -19,10 +19,10 @@ I'm a Mexican corporate lawyer (energy, hydrocarbons and mining, about eight yea
 
 <!-- today:start -->
 <p>
-  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5807782&amp;fecha=16/12/2026"><img src="assets/today.svg" width="100%" alt="Mexico&#x27;s Official Gazette, Wednesday, December 16, 2026: Decreto por el que se expropia por causa de utilidad pública la superficie de 00-10-11 hectáreas del ejido &quot;Pejelagarto&quot;, municipio de Candelaria, estado de Campeche, a favor de Tren Maya, S.A. de C.V. FIX 19.8737, UDI 8.984004."></a>
+  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5807937&amp;fecha=17/12/2026"><img src="assets/today.svg" width="100%" alt="Mexico&#x27;s Official Gazette, Thursday, December 17, 2026: Decreto por el que se expropia por causa de utilidad pública la superficie de 09-83-16 hectáreas del ejido &quot;Jagüey de Téllez&quot;, municipio de Zempoala, estado de Hidalgo, a favor de la Secretaría de Infraestructura… FIX 19.9660, UDI 8.984537."></a>
 </p>
 
-<sub>DOF, Wednesday, December 16, 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5807782&amp;fecha=16/12/2026">Decreto por el que se expropia por causa de utilidad pública la superficie de 00-10-11 hectáreas del ejido &quot;Pejelagarto&quot;, municipio de…</a> · 85 notes · FIX 19.8737 · UDI 8.984004 · <a href="https://beg-lag.github.io/dof-diario/">search the archive</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">refreshed every morning</a></sub>
+<sub>DOF, Thursday, December 17, 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5807937&amp;fecha=17/12/2026">Decreto por el que se expropia por causa de utilidad pública la superficie de 09-83-16 hectáreas del ejido &quot;Jagüey de Téllez&quot;, municipio…</a> · 138 notes · FIX 19.9660 · UDI 8.984537 · <a href="https://beg-lag.github.io/dof-diario/">search the archive</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">refreshed every morning</a></sub>
 <!-- today:end -->
 
 ## Law, compiled
