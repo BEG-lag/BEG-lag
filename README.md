@@ -19,10 +19,10 @@ I'm a Mexican corporate lawyer (energy, hydrocarbons and mining, about eight yea
 
 <!-- today:start -->
 <p>
-  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5808800&amp;fecha=23/12/2026"><img src="assets/today.svg" width="100%" alt="Mexico&#x27;s Official Gazette, Wednesday, December 23, 2026: Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Protección al Consumidor; la Ley sobre el Contrato de Seguro; la Ley de Instituciones de Seguros y de Fianzas; la Ley de… FIX 19.9640, UDI 8.987739."></a>
+  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5808897&amp;fecha=24/12/2026"><img src="assets/today.svg" width="100%" alt="Mexico&#x27;s Official Gazette, Thursday, December 24, 2026: Decreto por el que se expropia por causa de utilidad pública la superficie de 04-79-23 hectáreas del ejido &quot;El Cafetal&quot;, municipio de Bacalar, estado de Quintana Roo, a favor de Tren Maya, S.A. de C.V. FIX 19.9072, UDI 8.988273."></a>
 </p>
 
-<sub>DOF, Wednesday, December 23, 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5808800&amp;fecha=23/12/2026">Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Protección al Consumidor; la Ley sobre el…</a> · 63 notes · FIX 19.9640 · UDI 8.987739 · <a href="https://beg-lag.github.io/dof-diario/">search the archive</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">refreshed every morning</a></sub>
+<sub>DOF, Thursday, December 24, 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5808897&amp;fecha=24/12/2026">Decreto por el que se expropia por causa de utilidad pública la superficie de 04-79-23 hectáreas del ejido &quot;El Cafetal&quot;, municipio de…</a> · 101 notes · FIX 19.9072 · UDI 8.988273 · <a href="https://beg-lag.github.io/dof-diario/">search the archive</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">refreshed every morning</a></sub>
 <!-- today:end -->
 
 ## Law, compiled
