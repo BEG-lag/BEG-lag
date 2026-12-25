@@ -19,10 +19,10 @@ Soy abogado corporativo mexicano (energía, hidrocarburos y minería, unos ocho 
 
 <!-- today:start -->
 <p>
-  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5808897&amp;fecha=24/12/2026"><img src="assets/today.svg" width="100%" alt="DOF del jueves 24 de diciembre de 2026: Decreto por el que se expropia por causa de utilidad pública la superficie de 04-79-23 hectáreas del ejido &quot;El Cafetal&quot;, municipio de Bacalar, estado de Quintana Roo, a favor de Tren Maya, S.A. de C.V. FIX 19.9072, UDI 8.988273."></a>
+  <a href="https://dof.gob.mx/nota_detalle.php?codigo=5808897&amp;fecha=24/12/2026"><img src="assets/today.svg" width="100%" alt="Última edición del DOF, jueves 24 de diciembre de 2026: Decreto por el que se expropia por causa de utilidad pública la superficie de 04-79-23 hectáreas del ejido &quot;El Cafetal&quot;, municipio de Bacalar, estado de Quintana Roo, a favor de Tren Maya, S.A. de C.V. FIX 19.9072, UDI 8.988807."></a>
 </p>
 
-<sub>DOF del jueves 24 de diciembre de 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5808897&amp;fecha=24/12/2026">Decreto por el que se expropia por causa de utilidad pública la superficie de 04-79-23 hectáreas del ejido &quot;El Cafetal&quot;, municipio de…</a> · 101 notas · FIX 19.9072 · UDI 8.988273 · <a href="https://beg-lag.github.io/dof-diario/">busca en el archivo</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">se actualiza cada mañana</a></sub>
+<sub>Última edición del DOF, jueves 24 de diciembre de 2026: <a href="https://dof.gob.mx/nota_detalle.php?codigo=5808897&amp;fecha=24/12/2026">Decreto por el que se expropia por causa de utilidad pública la superficie de 04-79-23 hectáreas del ejido &quot;El Cafetal&quot;, municipio de…</a> · 101 notas · FIX 19.9072 · UDI 8.988807 · <a href="https://beg-lag.github.io/dof-diario/">busca en el archivo</a> · <a href="https://github.com/BEG-lag/BEG-lag/blob/main/.github/workflows/today.yml">se actualiza cada mañana</a></sub>
 <!-- today:end -->
 
 ## Derecho, compilado
